@@ -2,27 +2,27 @@ class Ifg < Formula
   desc "Command-line client for IronForge (repos, issues, PRs, CI, releases)"
   homepage "https://github.com/lengyuqu/ifg"
   license "MIT"
-  version "0.13.0"
+  version "0.15.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lengyuqu/ifg/releases/download/v0.13.0/ifg-0.13.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7c64a5ed410d8454d7bd29069312a364bb9c7095578dce57958f96afb1c77aab"
+      url "https://github.com/lengyuqu/ifg/releases/download/v0.15.0/ifg-0.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e8eb62cbf7763b1f48c315659b8aec82ee525f4fe964fb82ab3ebf1ab500895e"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lengyuqu/ifg/releases/download/v0.13.0/ifg-0.13.0-aarch64-apple-darwin.tar.gz"
-      sha256 "651417d4ecba5a9d86309d79b099706f9d69ecd319b6233612839152afd756b9"
+      url "https://github.com/lengyuqu/ifg/releases/download/v0.15.0/ifg-0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "51fb20f29184b4d1151396a6498190fcb3f41bb2821f3534edf112d7ae4cbc38"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/lengyuqu/ifg/releases/download/v0.13.0/ifg-0.13.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "72f7c956290734de521bc668eb17ee0708fa6e4af34ddb4352be88f708249b70"
+      url "https://github.com/lengyuqu/ifg/releases/download/v0.15.0/ifg-0.15.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "154e09e80236539878af86cb04946d1f271b9c190c8ceb93971bb85fa47a467f"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lengyuqu/ifg/releases/download/v0.13.0/ifg-0.13.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "25f0d1fab60d93b51101766e6b740f5a54b7e4dc906542e97b72114e7ba7f420"
+      url "https://github.com/lengyuqu/ifg/releases/download/v0.15.0/ifg-0.15.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "73f23088317802eb3252c998f4abc0d65152b3c7a4c858662f2aac92982d2fca"
     end
   end
 
